@@ -53,7 +53,9 @@ function buildPrompt(req: AnalyzeRequest): string {
 }
 
 export async function analyzeStylePhoto(req: AnalyzeRequest): Promise<PhotoAnalysisResult> {
-  const apiKey = process.env.GEMINI_API_KEY;
+  // Strip a byte-order mark and stray whitespace: keys piped in from Windows shells or
+  // pasted into dashboards often carry them, and fetch rejects such header values.
+  const apiKey = process.env.GEMINI_API_KEY?.replace(/^﻿/, "").trim();
   if (!apiKey) throw new AnalysisUnavailableError("GEMINI_API_KEY is not set");
 
   const ai = new GoogleGenAI({ apiKey });
