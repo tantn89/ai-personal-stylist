@@ -1,0 +1,414 @@
+[
+  {
+    "id": "sp_001",
+    "name": "Áo sơ mi cổ vuông tay bồng linen",
+    "category": "top",
+    "price_vnd": 245000,
+    "image_url": "/products/top.svg",
+    "affiliate_url": "https://shopee.vn/search?keyword=%C3%81o%20s%C6%A1%20mi%20c%E1%BB%95%20vu%C3%B4ng%20tay%20b%E1%BB%93ng%20linen",
+    "shop": "Shopee (mẫu)",
+    "suitable_body_shapes": [
+      "pear",
+      "rectangle",
+      "hourglass"
+    ],
+    "suitable_colors": [
+      "autumn_warm",
+      "spring_warm"
+    ],
+    "styles": [
+      "office",
+      "casual"
+    ],
+    "tags": [
+      "top_square_neck",
+      "top_puff_sleeve",
+      "color_earth_tone"
+    ]
+  },
+  {
+    "id": "sp_002",
+    "name": "Áo kiểu cổ V lụa mềm",
+    "category": "top",
+    "price_vnd": 219000,
+    "image_url": "/products/top.svg",
+    "affiliate_url": "https://shopee.vn/search?keyword=%C3%81o%20ki%E1%BB%83u%20c%E1%BB%95%20V%20l%E1%BB%A5a%20m%E1%BB%81m",
+    "shop": "Shopee (mẫu)",
+    "suitable_body_shapes": [
+      "apple",
+      "hourglass",
+      "inverted_triangle"
+    ],
+    "suitable_colors": [
+      "summer_cool",
+      "winter_cool"
+    ],
+    "styles": [
+      "office"
+    ],
+    "tags": [
+      "top_v_neck",
+      "top_fitted",
+      "color_neutral_cool"
+    ]
+  },
+  {
+    "id": "sp_003",
+    "name": "Áo thun cổ thuyền cotton",
+    "category": "top",
+    "price_vnd": 149000,
+    "image_url": "/products/top.svg",
+    "affiliate_url": "https://shopee.vn/search?keyword=%C3%81o%20thun%20c%E1%BB%95%20thuy%E1%BB%81n%20cotton",
+    "shop": "Shopee (mẫu)",
+    "suitable_body_shapes": [
+      "pear",
+      "rectangle"
+    ],
+    "suitable_colors": [
+      "spring_warm",
+      "summer_cool"
+    ],
+    "styles": [
+      "basic",
+      "casual"
+    ],
+    "tags": [
+      "top_boat_neck",
+      "top_relaxed",
+      "color_pastel"
+    ]
+  },
+  {
+    "id": "sp_004",
+    "name": "Áo len mỏng cổ V màu đá quý",
+    "category": "top",
+    "price_vnd": 289000,
+    "image_url": "/products/top.svg",
+    "affiliate_url": "https://shopee.vn/search?keyword=%C3%81o%20len%20m%E1%BB%8Fng%20c%E1%BB%95%20V%20m%C3%A0u%20%C4%91%C3%A1%20qu%C3%BD",
+    "shop": "Shopee (mẫu)",
+    "suitable_body_shapes": [
+      "apple",
+      "rectangle",
+      "inverted_triangle"
+    ],
+    "suitable_colors": [
+      "winter_cool"
+    ],
+    "styles": [
+      "office",
+      "casual"
+    ],
+    "tags": [
+      "top_v_neck",
+      "color_jewel_tone"
+    ]
+  },
+  {
+    "id": "sp_005",
+    "name": "Áo blouse đệm vai nhẹ",
+    "category": "top",
+    "price_vnd": 259000,
+    "image_url": "/products/top.svg",
+    "affiliate_url": "https://shopee.vn/search?keyword=%C3%81o%20blouse%20%C4%91%E1%BB%87m%20vai%20nh%E1%BA%B9",
+    "shop": "Shopee (mẫu)",
+    "suitable_body_shapes": [
+      "pear",
+      "apple"
+    ],
+    "suitable_colors": [
+      "autumn_warm",
+      "winter_cool"
+    ],
+    "styles": [
+      "office"
+    ],
+    "tags": [
+      "top_structured_shoulder",
+      "color_neutral_warm"
+    ]
+  },
+  {
+    "id": "sp_006",
+    "name": "Quần ống suông cạp cao",
+    "category": "bottom",
+    "price_vnd": 299000,
+    "image_url": "/products/bottom.svg",
+    "affiliate_url": "https://shopee.vn/search?keyword=Qu%E1%BA%A7n%20%E1%BB%91ng%20su%C3%B4ng%20c%E1%BA%A1p%20cao",
+    "shop": "Shopee (mẫu)",
+    "suitable_body_shapes": [
+      "pear",
+      "apple",
+      "rectangle",
+      "hourglass"
+    ],
+    "suitable_colors": [
+      "autumn_warm",
+      "winter_cool"
+    ],
+    "styles": [
+      "office",
+      "basic"
+    ],
+    "tags": [
+      "bottom_wide_leg",
+      "bottom_high_waist",
+      "color_neutral_warm"
+    ]
+  },
+  {
+    "id": "sp_007",
+    "name": "Quần ống đứng vải tuyết mưa",
+    "category": "bottom",
+    "price_vnd": 269000,
+    "image_url": "/products/bottom.svg",
+    "affiliate_url": "https://shopee.vn/search?keyword=Qu%E1%BA%A7n%20%E1%BB%91ng%20%C4%91%E1%BB%A9ng%20v%E1%BA%A3i%20tuy%E1%BA%BFt%20m%C6%B0a",
+    "shop": "Shopee (mẫu)",
+    "suitable_body_shapes": [
+      "inverted_triangle",
+      "rectangle",
+      "apple"
+    ],
+    "suitable_colors": [
+      "summer_cool",
+      "winter_cool"
+    ],
+    "styles": [
+      "office",
+      "basic"
+    ],
+    "tags": [
+      "bottom_straight_leg",
+      "color_neutral_cool"
+    ]
+  },
+  {
+    "id": "sp_008",
+    "name": "Chân váy chữ A midi",
+    "category": "bottom",
+    "price_vnd": 239000,
+    "image_url": "/products/bottom.svg",
+    "affiliate_url": "https://shopee.vn/search?keyword=Ch%C3%A2n%20v%C3%A1y%20ch%E1%BB%AF%20A%20midi",
+    "shop": "Shopee (mẫu)",
+    "suitable_body_shapes": [
+      "pear",
+      "inverted_triangle",
+      "rectangle"
+    ],
+    "suitable_colors": [
+      "spring_warm",
+      "summer_cool"
+    ],
+    "styles": [
+      "casual",
+      "office"
+    ],
+    "tags": [
+      "bottom_a_line_skirt",
+      "color_pastel"
+    ]
+  },
+  {
+    "id": "sp_009",
+    "name": "Chân váy bút chì cạp cao",
+    "category": "bottom",
+    "price_vnd": 229000,
+    "image_url": "/products/bottom.svg",
+    "affiliate_url": "https://shopee.vn/search?keyword=Ch%C3%A2n%20v%C3%A1y%20b%C3%BAt%20ch%C3%AC%20c%E1%BA%A1p%20cao",
+    "shop": "Shopee (mẫu)",
+    "suitable_body_shapes": [
+      "hourglass",
+      "inverted_triangle"
+    ],
+    "suitable_colors": [
+      "winter_cool",
+      "autumn_warm"
+    ],
+    "styles": [
+      "office"
+    ],
+    "tags": [
+      "bottom_pencil_skirt",
+      "bottom_high_waist",
+      "color_neutral_warm"
+    ]
+  },
+  {
+    "id": "sp_010",
+    "name": "Quần jeans ống rộng màu nâu",
+    "category": "bottom",
+    "price_vnd": 319000,
+    "image_url": "/products/bottom.svg",
+    "affiliate_url": "https://shopee.vn/search?keyword=Qu%E1%BA%A7n%20jeans%20%E1%BB%91ng%20r%E1%BB%99ng%20m%C3%A0u%20n%C3%A2u",
+    "shop": "Shopee (mẫu)",
+    "suitable_body_shapes": [
+      "pear",
+      "inverted_triangle"
+    ],
+    "suitable_colors": [
+      "autumn_warm",
+      "spring_warm"
+    ],
+    "styles": [
+      "casual",
+      "basic"
+    ],
+    "tags": [
+      "bottom_wide_leg",
+      "color_earth_tone"
+    ]
+  },
+  {
+    "id": "sp_011",
+    "name": "Đầm quấn (wrap) dáng midi",
+    "category": "dress",
+    "price_vnd": 349000,
+    "image_url": "/products/dress.svg",
+    "affiliate_url": "https://shopee.vn/search?keyword=%C4%90%E1%BA%A7m%20qu%E1%BA%A5n%20%28wrap%29%20d%C3%A1ng%20midi",
+    "shop": "Shopee (mẫu)",
+    "suitable_body_shapes": [
+      "apple",
+      "hourglass",
+      "pear"
+    ],
+    "suitable_colors": [
+      "autumn_warm",
+      "spring_warm"
+    ],
+    "styles": [
+      "casual",
+      "office"
+    ],
+    "tags": [
+      "dress_wrap",
+      "color_earth_tone"
+    ]
+  },
+  {
+    "id": "sp_012",
+    "name": "Đầm chữ A cổ vuông",
+    "category": "dress",
+    "price_vnd": 329000,
+    "image_url": "/products/dress.svg",
+    "affiliate_url": "https://shopee.vn/search?keyword=%C4%90%E1%BA%A7m%20ch%E1%BB%AF%20A%20c%E1%BB%95%20vu%C3%B4ng",
+    "shop": "Shopee (mẫu)",
+    "suitable_body_shapes": [
+      "pear",
+      "rectangle",
+      "inverted_triangle"
+    ],
+    "suitable_colors": [
+      "summer_cool",
+      "spring_warm"
+    ],
+    "styles": [
+      "casual"
+    ],
+    "tags": [
+      "dress_a_line",
+      "top_square_neck",
+      "color_pastel"
+    ]
+  },
+  {
+    "id": "sp_013",
+    "name": "Đầm suông cổ V màu xanh ngọc",
+    "category": "dress",
+    "price_vnd": 359000,
+    "image_url": "/products/dress.svg",
+    "affiliate_url": "https://shopee.vn/search?keyword=%C4%90%E1%BA%A7m%20su%C3%B4ng%20c%E1%BB%95%20V%20m%C3%A0u%20xanh%20ng%E1%BB%8Dc",
+    "shop": "Shopee (mẫu)",
+    "suitable_body_shapes": [
+      "apple",
+      "rectangle"
+    ],
+    "suitable_colors": [
+      "winter_cool",
+      "summer_cool"
+    ],
+    "styles": [
+      "office",
+      "casual"
+    ],
+    "tags": [
+      "top_v_neck",
+      "color_jewel_tone"
+    ]
+  },
+  {
+    "id": "sp_014",
+    "name": "Áo blazer dáng suông",
+    "category": "outerwear",
+    "price_vnd": 459000,
+    "image_url": "/products/outerwear.svg",
+    "affiliate_url": "https://shopee.vn/search?keyword=%C3%81o%20blazer%20d%C3%A1ng%20su%C3%B4ng",
+    "shop": "Shopee (mẫu)",
+    "suitable_body_shapes": [
+      "rectangle",
+      "pear",
+      "apple"
+    ],
+    "suitable_colors": [
+      "autumn_warm",
+      "winter_cool"
+    ],
+    "styles": [
+      "office"
+    ],
+    "tags": [
+      "outer_blazer",
+      "top_structured_shoulder",
+      "color_neutral_warm"
+    ]
+  },
+  {
+    "id": "sp_015",
+    "name": "Áo khoác lửng dáng ngắn",
+    "category": "outerwear",
+    "price_vnd": 389000,
+    "image_url": "/products/outerwear.svg",
+    "affiliate_url": "https://shopee.vn/search?keyword=%C3%81o%20kho%C3%A1c%20l%E1%BB%ADng%20d%C3%A1ng%20ng%E1%BA%AFn",
+    "shop": "Shopee (mẫu)",
+    "suitable_body_shapes": [
+      "hourglass",
+      "pear",
+      "inverted_triangle"
+    ],
+    "suitable_colors": [
+      "spring_warm",
+      "summer_cool"
+    ],
+    "styles": [
+      "casual"
+    ],
+    "tags": [
+      "outer_cropped_jacket",
+      "color_pastel"
+    ]
+  },
+  {
+    "id": "sp_016",
+    "name": "Áo blazer xám lạnh",
+    "category": "outerwear",
+    "price_vnd": 479000,
+    "image_url": "/products/outerwear.svg",
+    "affiliate_url": "https://shopee.vn/search?keyword=%C3%81o%20blazer%20x%C3%A1m%20l%E1%BA%A1nh",
+    "shop": "Shopee (mẫu)",
+    "suitable_body_shapes": [
+      "inverted_triangle",
+      "hourglass",
+      "rectangle"
+    ],
+    "suitable_colors": [
+      "summer_cool",
+      "winter_cool"
+    ],
+    "styles": [
+      "office",
+      "basic"
+    ],
+    "tags": [
+      "outer_blazer",
+      "color_neutral_cool"
+    ]
+  }
+]

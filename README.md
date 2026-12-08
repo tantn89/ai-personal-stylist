@@ -1,36 +1,66 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# AI Personal Stylist (MVP)
 
-## Getting Started
+A mobile-first web app for the Vietnamese market: a user uploads one photo, enters height, weight and preferred style, and gets a **Style Card** (body shape, personal colour season, colours to wear and avoid, fit rules with reasons) plus 3–5 matching products with affiliate links. No app install, no login, under 30 seconds.
 
-First, run the development server:
+Built as a lean validation MVP: every piece runs on a free tier, photos are never stored, and the whole flow is one Next.js app.
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+## How it works
+
+```
+Browser                                   Next.js route  /api/analyze              Gemini
+───────                                   ──────────────────────────               ──────
+form + photo ──resize to 1024px JPEG──▶   1. validate input (zod)
+ (EXIF/GPS stripped by the canvas)        2. rate limit per IP (Upstash or memory)
+                                          3. photo + inputs  ───────────────────▶  structured JSON
+                                                                                   (response schema)
+                                          4. validate reply against the schema ◀──
+                                          5. score the catalog, pick 3–5 items
+Style Card + products  ◀──────────────────6. JSON response (photo dropped)
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+- **Fixed vocabulary.** Body shapes, colour seasons and style tags are codes shared by the model's JSON schema and the product catalog (`src/lib/style-vocabulary.ts`), so matching never depends on free text.
+- **Validated AI output.** Gemini answers with `responseJsonSchema` generated from the same zod schema the server validates with (`src/lib/analysis-schema.ts`). A reply that does not fit is never shown.
+- **Bad photos are caught by the model.** Too dark, blurry, no person, several people or heavy filters return a friendly "please retake" message instead of a guess.
+- **Explainable matching** (`src/lib/product-matching.ts`): +3 body shape fit, +3 colour season fit, +2 preferred style, +1 per shared tag; a product must fit the shape or the season; at most two items per category.
+- **Privacy.** The photo is resized in the browser, sent once, kept only in the request's memory and never written to disk, a database or logs. The server logs error types only.
+- **Cost control.** Per-IP daily limit (default 5) and the API key stays server-side. Put a budget cap on the Gemini project as well.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## Stack (all free tiers)
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+| Part | Choice |
+|---|---|
+| App + API | Next.js 16 (App Router), TypeScript, Tailwind CSS 4, deployed on Vercel |
+| Vision model | Gemini (`gemini-3.5-flash-lite`, low thinking; configurable) via `@google/genai` |
+| Rate limit | Upstash Redis free tier when configured, in-memory fallback otherwise |
+| Analytics | PostHog free tier (optional): upload, result viewed, photo rejected, affiliate click, Style Card saved, feedback |
+| Catalog | `src/data/products.json`, validated at load time |
 
-## Learn More
+Model note (Dec 2026): `gemini-2.5-flash` is closed to new API keys. On one test photo, `gemini-3.5-flash` took 11–38 s and `gemini-3.5-flash-lite` with low thinking about 4 s, so the lite model is the default to meet the ~10 s target.
 
-To learn more about Next.js, take a look at the following resources:
+## Run locally
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+```bash
+npm install
+cp .env.example .env.local   # add GEMINI_API_KEY
+npm run dev
+```
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+Checks: `npm test` (matching and schema), `npm run lint`, `npm run typecheck`, `npm run build`.
 
-## Deploy on Vercel
+## Product catalog
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+`src/data/products.json` ships with 16 **sample** products (placeholder images, Shopee search links) so the flow works end to end. Replace them with the curated list: each product needs `category`, `price_vnd`, `image_url`, `affiliate_url`, the body shapes and colour seasons it suits, the styles it fits and tags from `STYLE_TAGS`. An invalid row fails loudly at load time.
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+## Deploy (Vercel)
+
+1. Import the repository in Vercel.
+2. Set `GEMINI_API_KEY` (and optionally the Upstash and PostHog variables from `.env.example`).
+3. Deploy. In Google AI Studio, enable billing with a budget cap before real users upload photos: on the free tier Google may use inputs to improve its products, on the paid tier it does not.
+
+## Privacy
+
+Photos are processed in memory for one request and then dropped. They are sent to the Gemini API for analysis; see Google's Gemini API terms for how inputs are handled on free versus paid tiers.
+
+## License
+
+MIT
